@@ -7,3 +7,4 @@ node_modules/
 *.offset
 py-kafka
 basics-tutor
+artifact
