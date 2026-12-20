@@ -49,7 +49,7 @@ def me(user: dict = Depends(current_user)):
 
 @app.get("/admin")
 def admin_area(user: dict = Depends(require_admin)):
-    return {"message": f"welcome to the admin area, {user["username"]}"}
+    return {"message": f"welcome to the admin area, {user['username']}"}
 
 @app.post("/logout")
 def logout(request: Request, resposne: Response):
